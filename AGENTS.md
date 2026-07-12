@@ -1,4 +1,9 @@
-# AGENTS.md
+# bun-client
+
+`bun-client` is a Bun and TypeScript API client template. A client facade maps
+high-level methods to typed HTTP transport requests and returns typed response
+models, exposed behind a single public export boundary at `src/index.ts` and
+consumed as Bun-readable TypeScript from a GitHub URL dependency.
 
 ## Directory Structure
 
